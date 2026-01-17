@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE music SYSTEM "catalogo.dtd">
+<cataleg_music>
+    <llista_artistes>
+        <artista id="art01">
+            <nom>Yung Beef</nom>
+            <pais>Espanya</pais>
+            <genere>Trap</genere>
+        </artista>
+        <artista id="art02">
+            <nom>Future</nom>
+            <genere>Hip Hop</genere>
+        </artista>
+        <artista id="art03">
+            <nom>PNL</nom>
+            <pais>Francia</pais>
+        </artista>
+    </llista_artistes>
+
+    <llista_albumes>
+        <album id="alb01">
+            <titol>ADROMICFMS 4</titol>
+            <any>2018</any>
+            <artistes>
+                <artista_ref ref="art01"/>
+            </artistes>
+        </album>
+        <album id="alb02">
+            <titol>DS2</titol>
+            <any>2015</any>
+            <artistes>
+                <artista_ref ref="art02"/>
+            </artistes>
+        </album>
+        <album id="alb03">
+            <titol>Dans la légende</titol>
+            <any>2016</any>
+            <artistes>
+                <artista_ref ref="art03"/>
+            </artistes>
+        </album>
+    </llista_albumes>
+
+    <llista_recomanacions_albumes>
+        <recomanacio ref="alb01"/>
+        <recomanacio ref="alb02"/>
+        <recomanacio ref="alb03"/>
+    </llista_recomanacions_albumes>
+</cataleg_music>
